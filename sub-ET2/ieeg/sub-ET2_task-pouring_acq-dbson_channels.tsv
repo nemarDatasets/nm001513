@@ -1,0 +1,6 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	reference	group	status	status_description	description
+LFP1	DBS	µV	1	n/a	2048.0	bipolar	n/a	good	n/a	thalamic (VIM/ZI) bipolar LFP, row 1 of the release 'LFP' array; contact pair and hemisphere not stated in the release
+LFP2	DBS	µV	1	n/a	2048.0	bipolar	n/a	good	n/a	thalamic (VIM/ZI) bipolar LFP, row 2 of the release 'LFP' array; contact pair and hemisphere not stated in the release
+LFP3	DBS	µV	1	n/a	2048.0	bipolar	n/a	good	n/a	thalamic (VIM/ZI) bipolar LFP, row 3 of the release 'LFP' array; contact pair and hemisphere not stated in the release
+LFP4	DBS	µV	1	n/a	2048.0	bipolar	n/a	good	n/a	thalamic (VIM/ZI) bipolar LFP, row 4 of the release 'LFP' array; contact pair and hemisphere not stated in the release
+LFP5	DBS	µV	1	n/a	2048.0	bipolar	n/a	good	n/a	thalamic (VIM/ZI) bipolar LFP, row 5 of the release 'LFP' array; contact pair and hemisphere not stated in the release

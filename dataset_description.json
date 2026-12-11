@@ -1,0 +1,54 @@
+{
+  "Name": "Local Field Potential (LFP) data recorded from externalized Essential Tremor DBS Patients during 3 upper-limb movement tasks",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative",
+  "License": "CC-BY-SA-4.0",
+  "Authors": [
+    "Rodriguez, F.",
+    "He, S.",
+    "Tan, H."
+  ],
+  "HowToAcknowledge": "Cite the dataset (Rodriguez F, He S, Tan H. Local Field Potential (LFP) data recorded from externalized Essential Tremor DBS patients during 3 upper-limb movement tasks. University of Oxford, 2022. doi:10.5287/bodleian:ZVNyvrw7R) and He S et al. Closed-Loop Deep Brain Stimulation for Essential Tremor Based on Thalamic Local Field Potentials. Mov Disord 2021;36(4):863-873.",
+  "Funding": [
+    "Medical Research Council, UKRI (MR/P012272/1)",
+    "Medical Research Council, UKRI (MC_UU_12024/1)",
+    "Medical Research Council, UKRI (MC_UU_00003/2)",
+    "S. He: BRAIN Non-Clinical Post-Doctoral Fellowship"
+  ],
+  "EthicsApprovals": [
+    "The study was approved by the local ethics committee and all patients gave informed written consent before the experiment."
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.5287/bodleian:ZVNyvrw7R",
+    "https://data.mrc.ox.ac.uk/lfp-et-dbs",
+    "https://doi.org/10.1002/mds.28513",
+    "https://github.com/fer-rplazas/feature-extraction-methods"
+  ],
+  "Keywords": [
+    "essential tremor",
+    "deep brain stimulation",
+    "thalamus",
+    "VIM",
+    "local field potential",
+    "movement decoding",
+    "closed-loop DBS"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://data.mrc.ox.ac.uk/lfp-et-dbs",
+      "DOI": "10.5287/bodleian:ZVNyvrw7R",
+      "Version": "2022 (essential_tremor.zip, sha256 3d0ba60f14ac18fda4780fabcd0474c38431b0a6591d794c93fb7f43243ed987)"
+    }
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "Authors' processing",
+      "Description": "Bipolar thalamic LFP high-pass filtered (4th-order one-pass Butterworth, 1 Hz) at 2048 Hz, movement label per sample from EMG/accelerometer; released as HDF5 (release README)."
+    },
+    {
+      "Name": "b3w12_convert_ett.py",
+      "Description": "Repackaging of every HDF5 file to BrainVision float32 with unchanged values; label array to events.tsv as runs of equal value. Code in code/."
+    }
+  ],
+  "Version": "1.0.0"
+}

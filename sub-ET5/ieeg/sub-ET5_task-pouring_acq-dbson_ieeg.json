@@ -1,0 +1,31 @@
+{
+  "TaskName": "pouring",
+  "TaskDescription": "Pouring rice between two cups (release README; details in He et al. 2021, Mov Disord 36(4):863-873)",
+  "SamplingFrequency": 2048.0,
+  "PowerLineFrequency": 50,
+  "SoftwareFilters": {
+    "HighPass": {
+      "CutoffHz": 1,
+      "Description": "authors' 4th-order one-pass (causal) Butterworth high-pass, 1 Hz (release README)"
+    }
+  },
+  "HardwareFilters": {
+    "LowPass": {
+      "Description": "TMSi Porti: first-order low-pass with -3 dB at 4.8 kHz and digital sinc3 filter with 553 Hz cut-off (He et al. 2021)"
+    }
+  },
+  "Manufacturer": "TMS International",
+  "ManufacturersModelName": "Porti",
+  "iEEGReference": "bipolar: two adjacent contacts or two contacts neighbouring the stimulation contact, recorded in differential bipolar mode (He et al. 2021); the pair of each row is not stated in the release",
+  "iEEGGround": "n/a",
+  "iEEGPlacementScheme": "bilateral DBS leads targeting VIM thalamus and/or zona incerta (He et al. 2021)",
+  "RecordingType": "continuous",
+  "RecordingDuration": 400.739746,
+  "DBSChannelCount": 6,
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 0,
+  "EEGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "ElectricalStimulation": true,
+  "ElectricalStimulationParameters": "release file label 'on' (DBS stimulation on/off); stimulation in He et al. 2021: monopolar, 130 Hz, 60 us biphasic pulses, 1-3 V"
+}

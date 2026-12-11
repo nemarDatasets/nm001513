@@ -1,0 +1,5 @@
+{
+  "iEEGCoordinateSystem": "Other",
+  "iEEGCoordinateUnits": "n/a",
+  "iEEGCoordinateSystemDescription": "No per-channel coordinates: channels are unnamed bipolar pairs. He et al. 2021 Table 1 gives the ACPC coordinates (mm) of the top and bottom contact of each lead for this patient: L top 15.8/0.4/3.1, bottom 11.8/-4.8/-3.2; R top 14.6/-1.2/3.8, bottom 10.2/-6.2/-2.6 (see README)."
+}

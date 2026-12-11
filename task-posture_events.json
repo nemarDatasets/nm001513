@@ -1,0 +1,32 @@
+{
+  "trial_type": {
+    "Description": "label_1 / label_0: run of samples where the release 'label' array is 1 / 0",
+    "Levels": {
+      "label_1": "label = 1",
+      "label_0": "label = 0"
+    },
+    "LongName": "Event category"
+  },
+  "value": {
+    "Description": "value of the release boolean 'label' array (movement label the authors extracted from EMG and accelerometer data on the arms and hands)",
+    "LongName": "Event marker value",
+    "Levels": {
+      "0": "label_0",
+      "1": "label_1"
+    }
+  },
+  "sample": {
+    "Description": "first sample of the run (0-based, 2048 Hz)",
+    "LongName": "Event sample"
+  },
+  "duration": {
+    "LongName": "Event duration",
+    "Description": "Duration of the event (measured from onset) in seconds. Must be zero, positive, or n/a if unavailable. A zero value indicates an impulse event.",
+    "Units": "s"
+  },
+  "onset": {
+    "LongName": "Event onset",
+    "Description": "Onset (in seconds) of the event, measured from the beginning of the acquisition of the first data point stored in the corresponding recording file. Negative onsets account for events before the first stored data point.",
+    "Units": "s"
+  }
+}

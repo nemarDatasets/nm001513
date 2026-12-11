@@ -1,0 +1,6 @@
+{
+  "SpatialReference": "none: no electrode coordinates are included in the source release (x, y, z = n/a)",
+  "region_stated": {
+    "Description": "Target stated in He et al. 2021 (VIM motor thalamus and/or ZI); the release does not say which contacts form each channel"
+  }
+}
