@@ -64,13 +64,8 @@ most dorsal (top: contact 4, contact 5 for ET8) and most ventral (bottom: contac
 Sex and age are from He et al. 2021 Table 1, whose patient numbers ET1-ET8 match the release folders (the release refers
 to that paper for the patients' clinical details).
 
-## Overlap with other NEMAR datasets
-He et al. 2025 (Brain 148(6):2093-2107) state that their patients 1-7 and 12 were published in He et al. 2021, i.e. the
-same patients as this dataset. Their release ("Bilateral recordings of EEGs, LFPs, and tremor in people with essential
-tremor under DBS-OFF and DBS-ON conditions", doi:10.60964/bndu-kshc-a492) contains raw posture-task recordings (thalamic LFP,
-ET6 = sub-0014, ET7 = sub-0012, ET8 = sub-0006 (participants.tsv `nm000445_participant`). These 13 posture recordings are the
-same recordings in both datasets (here the 1 Hz high-passed LFP, there the raw multi-channel file); the pegboard and pouring
-pooling the two datasets.
+## Overlap with other datasets
+He et al. 2025 (Brain 148(6):2093-2107) report that a subset of participants from He et al. 2021 are also included in their separate clinical release ("Bilateral recordings of EEGs, LFPs, and tremor in people with essential tremor under DBS-OFF and DBS-ON conditions", doi:10.60964/bndu-kshc-a492), which contains raw multi-channel posture-task recordings. Because posture-task LFP recordings overlap between the two releases (1 Hz high-pass filtered LFP here versus raw multi-channel recordings there), researchers should not count the two releases as independent cohorts or pool overlapping posture recordings without accounting for duplicate participants and recordings. The pegboard and pouring tasks are unique to this release. No participant-level crosswalk is provided here.
 
 ## Privacy
 The release contains no names, dates or hospital identifiers (HDF5 files carry no attributes; patients are ET1-ET8).

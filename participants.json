@@ -21,11 +21,5 @@
   },
   "acpc_top_bottom_contacts_mm": {
     "Description": "He et al. 2021 Table 1: ACPC coordinates x/y/z (mm) of the most dorsal (top: L4/R4, L5/R5 for ET8) and most ventral (bottom: L1/R1) contacts per hemisphere, as printed (x is the lateral distance, unsigned)"
-  },
-  "nm000445_participant": {
-    "Description": "Same person in NEMAR nm000445 (He et al. 2025 raw posture recordings, MRC BNDU doi:10.60964/bndu-kshc-a492): its posture recordings are identical to this participant's (same number of samples; zero-lag correlation of the 1 Hz high-passed LFP up to 0.998). n/a = no match in nm000445. Count each person once when pooling the two datasets."
-  },
-  "nm000445_shared_posture_recordings": {
-    "Description": "Which posture recordings (DBS off / on) are the same recording in both datasets: this dataset holds the 1 Hz high-passed LFP, nm000445 the raw multi-channel recording. ET4: only the DBS-off recording matches."
   }
 }

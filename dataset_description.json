@@ -50,5 +50,5 @@
       "Description": "Repackaging of every HDF5 file to BrainVision float32 with unchanged values; label array to events.tsv as runs of equal value. Code in code/."
     }
   ],
-  "Version": "1.0.0"
+  "Version": "1.0.1"
 }
