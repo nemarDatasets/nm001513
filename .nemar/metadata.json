@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Local Field Potential (LFP) data recorded from externalized Essential Tremor DBS Patients during 3 upper-limb movement tasks",
+  "description": "Local field potentials recorded from bilateral thalamic deep brain stimulation leads (VIM and/or zona incerta) in 8 essential tremor patients, with leads externalised a few days after implantation. Patients performed pegboard insertion, posture hold and rice-pouring tasks with DBS on and off. This BIDS derivative provides 1 Hz high-pass filtered LFP at 2048 Hz with per-sample movement labels derived from EMG and accelerometer data.",
+  "methods_description": "Bipolar LFPs were recorded in differential mode with a TMSi Porti amplifier at 2048 Hz from Abbott Infinity directional leads or a Boston Scientific linear lead. Signals were high-pass filtered (4th-order Butterworth, 1 Hz). Stimulation in the on condition was monopolar, 130 Hz, 60 us biphasic pulses, at 1-3 V.",
+  "license": "CC-BY-SA-4.0",
+  "dataset_type": "derivative",
   "authors": {
     "Rodriguez, F.": {},
     "He, S.": {
@@ -10,6 +15,33 @@
       "orcid": "0000-0001-8038-3029"
     }
   },
+  "keywords": [
+    {
+      "term": "essential tremor"
+    },
+    {
+      "term": "Deep Brain Stimulation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
+    },
+    {
+      "term": "local field potential"
+    },
+    {
+      "term": "Thalamus",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D013788"
+    },
+    {
+      "term": "iEEG"
+    },
+    {
+      "term": "movement decoding"
+    },
+    {
+      "term": "closed-loop DBS"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5287/bodleian:ZVNyvrw7R",
@@ -57,54 +89,23 @@
       "funder_name": "BRAIN Non-Clinical Post-Doctoral Fellowship"
     }
   ],
-  "title": "Local Field Potential (LFP) data recorded from externalized Essential Tremor DBS Patients during 3 upper-limb movement tasks",
-  "license": "CC-BY-SA-4.0",
-  "dataset_type": "derivative",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
   "modalities": [
     "ieeg"
   ],
-  "resource_type_specific": "iEEG Dataset",
   "sizes": [
     "743 MB (81 files)"
   ],
   "formats": [
     ".eeg",
+    ".html",
     ".json",
+    ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "description": "Thalamic local field potentials (LFPs) recorded from bilateral DBS leads (VIM/ZI targets) in 8 essential tremor patients, with leads externalised a few days after implantation. Patients performed pegboard insertion, posture hold and rice-pouring tasks with DBS on and off. This BIDS derivative iEEG release contains the authors' 1 Hz high-pass filtered signals sampled at 2048 Hz, with per-sample movement labels derived from EMG and accelerometer data.",
-  "methods_description": "Bipolar LFPs were recorded in differential mode with a TMSi Porti amplifier at 2048 Hz from Abbott Infinity directional leads (ET1-ET7) or a Boston Scientific linear lead (ET8). Signals were high-pass filtered (4th-order Butterworth, 1 Hz). Stimulation in the on condition was monopolar, 130 Hz, 60 us biphasic pulses, 1-3 V.",
-  "keywords": [
-    {
-      "term": "Essential Tremor",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D020329"
-    },
-    {
-      "term": "Deep Brain Stimulation",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
-    },
-    {
-      "term": "Thalamus",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D013788"
-    },
-    {
-      "term": "local field potential"
-    },
-    {
-      "term": "intracranial EEG"
-    },
-    {
-      "term": "movement decoding"
-    },
-    {
-      "term": "closed-loop DBS"
-    }
-  ],
-  "source_hash": "2f9006d13c2c5116f02b044ea40d454540ef94b46a2595e6ec265d6ebf213f2e"
+  "source_hash": "532693e886186ca0fc8b8f7fadd6f37514c4ded44bf34b0a335f69df206982d0"
 }
