@@ -43,7 +43,6 @@ Rodriguez, F., He, S., Tan, H.. "Local Field Potential (LFP) data recorded from 
   `good` because the release does not flag them.
 - `events.tsv`: the release `label` array written as consecutive runs of equal value (`label_1` / `label_0`, with the
   first sample); this reproduces the array exactly.
-- `code/`: conversion script and a per-file report (round-trip errors, MNE read check).
 
 ## Recording (from He et al. 2021, the publication the release refers to)
 - Bipolar LFPs from two adjacent contacts or two contacts neighbouring the stimulation contact, recorded in differential

@@ -47,7 +47,7 @@
     },
     {
       "Name": "b3w12_convert_ett.py",
-      "Description": "Repackaging of every HDF5 file to BrainVision float32 with unchanged values; label array to events.tsv as runs of equal value. Code in code/."
+      "Description": "Repackaging of every HDF5 file to BrainVision float32 with unchanged values; label array to events.tsv as runs of equal value.Conversion script is not included in this release."
     }
   ],
   "Version": "1.0.1"

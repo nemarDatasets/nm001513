@@ -1,5 +1,6 @@
-1.0.1 2026-12-16
+1.0.1 2026-12-19
   - Privacy fix: remove person-by-person crosswalk and linked per-person recording counts to the separate clinical dataset from participants.tsv, participants.json, and README while retaining the dataset-level overlap and duplicate-recording warning.
 
 1.0.0 2026-12-11
   - Clean-history BIDS release with scrubbed recording headers, regular-Git NeuralReport QC, and verified SourceDatasets/EthicsApprovals.
+  - Removed absent code/ directory claims from README and dataset_description.json.
