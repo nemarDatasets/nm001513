@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Local Field Potential (LFP) data recorded from externalized Essential Tremor DBS Patients during 3 upper-limb movement tasks",
-  "description": "Bipolar local field potentials recorded from bilateral thalamic DBS leads (VIM/ZI targets) in 8 essential tremor patients while the leads were externalised a few days after implantation. Patients performed pegboard insertion, posture hold and rice-pouring tasks with DBS on and off. This BIDS derivative release contains the authors' 1 Hz high-pass filtered signals and per-sample movement labels derived from EMG and accelerometer data.",
-  "methods_description": "Bipolar LFPs were recorded in differential mode with a TMSi Porti amplifier at 2048 Hz from Abbott directional leads (ET1-ET7) or a Boston Scientific linear lead (ET8). Stimulation in the on condition was monopolar, 130 Hz, 60 us biphasic pulses, 1-3 V. Signals were high-pass filtered with a 4th-order one-pass Butterworth filter at 1 Hz, and movement labels were derived from EMG and accelerometer data.",
+  "description": "Bipolar local field potentials recorded from bilateral thalamic deep brain stimulation leads (targeting VIM and/or zona incerta) in 8 essential tremor patients. Recordings were made with externalised leads a few days after implantation during a pegboard insertion task, a posture hold and a rice-pouring task, with DBS on and off. This derivative release contains 1 Hz high-pass filtered LFP signals and per-sample movement labels derived from EMG and accelerometer data.",
+  "methods_description": "Bipolar LFPs were recorded from adjacent contacts of Abbott directional leads (ET1-ET7) or a Boston Scientific linear lead (ET8) in differential mode with a TMSi Porti amplifier at 2048 Hz. Stimulation in the on condition was monopolar, 130 Hz, 60 us biphasic pulses at 1-3 V. Signals were high-pass filtered with a 4th-order one-pass Butterworth filter at 1 Hz, and movement labels were derived from EMG and accelerometer data.",
   "license": "CC-BY-SA-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -17,15 +17,17 @@
   },
   "keywords": [
     {
-      "term": "essential tremor"
+      "term": "local field potential"
+    },
+    {
+      "term": "Essential Tremor",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D020329"
     },
     {
       "term": "Deep Brain Stimulation",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
-    },
-    {
-      "term": "local field potentials"
     },
     {
       "term": "Thalamus",
@@ -107,5 +109,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "129590e00654c0f5d3f671d272e909ab4a26e52e1a7d2550f5c6cb70ce7859c1"
+  "source_hash": "54c7384c627a391f2f3c55edf68aeb347e6fdace8e9051cd29c9419a372029ed"
 }
