@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Local Field Potential (LFP) data recorded from externalized Essential Tremor DBS Patients during 3 upper-limb movement tasks",
-  "description": "Local field potentials recorded from bilateral thalamic deep brain stimulation leads (VIM and/or zona incerta) in 8 essential tremor patients, with leads externalised a few days after implantation. Patients performed pegboard insertion, posture hold and rice-pouring tasks with DBS on and off. This BIDS derivative provides 1 Hz high-pass filtered LFP at 2048 Hz with per-sample movement labels derived from EMG and accelerometer data.",
-  "methods_description": "Bipolar LFPs were recorded in differential mode with a TMSi Porti amplifier at 2048 Hz from Abbott Infinity directional leads or a Boston Scientific linear lead. Signals were high-pass filtered (4th-order Butterworth, 1 Hz). Stimulation in the on condition was monopolar, 130 Hz, 60 us biphasic pulses, at 1-3 V.",
+  "description": "Bipolar local field potentials recorded from bilateral thalamic DBS leads (VIM/ZI targets) in 8 essential tremor patients while the leads were externalised a few days after implantation. Patients performed pegboard insertion, posture hold and rice-pouring tasks with DBS on and off. This BIDS derivative release contains the authors' 1 Hz high-pass filtered signals and per-sample movement labels derived from EMG and accelerometer data.",
+  "methods_description": "Bipolar LFPs were recorded in differential mode with a TMSi Porti amplifier at 2048 Hz from Abbott directional leads (ET1-ET7) or a Boston Scientific linear lead (ET8). Stimulation in the on condition was monopolar, 130 Hz, 60 us biphasic pulses, 1-3 V. Signals were high-pass filtered with a 4th-order one-pass Butterworth filter at 1 Hz, and movement labels were derived from EMG and accelerometer data.",
   "license": "CC-BY-SA-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -25,7 +25,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D046690"
     },
     {
-      "term": "local field potential"
+      "term": "local field potentials"
     },
     {
       "term": "Thalamus",
@@ -107,5 +107,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "532693e886186ca0fc8b8f7fadd6f37514c4ded44bf34b0a335f69df206982d0"
+  "source_hash": "129590e00654c0f5d3f671d272e909ab4a26e52e1a7d2550f5c6cb70ce7859c1"
 }
